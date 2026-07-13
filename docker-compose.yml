@@ -1,0 +1,19 @@
+version: "3.8"
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: dev
+    ports:
+      - "3124:3000"
+
+
+  app-release:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: release
+    ports:
+      - "3125:3000"

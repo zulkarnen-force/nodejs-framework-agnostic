@@ -1,0 +1,23 @@
+{
+  "name": "th-260703",
+  "private": true,
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "build": "bun build ./src/index.ts --target=bun --outdir=./dist",
+    "start": "bun run ./dist/index.js",
+    "compile": "bun build ./src/index.ts --compile --outfile=server"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/express": "^5.0.6",
+    "@types/pg": "^8.20.0",
+    "prisma": "^7.8.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "hono": "^4.12.27"
+  }
+}
